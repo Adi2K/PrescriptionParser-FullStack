@@ -8,8 +8,8 @@ You will be using the [OpenAI Node.js Library](https://github.com/openai/openai-
 
 ## Objectives
 We are not just looking for working code. We are evaluating:
-1.  **Architecture:** Separation of concerns (Frontend vs Backend).
-2.  **Security:** Proper handling of API keys (Backend Proxy pattern).
+1.  **Architecture:** Separation of concerns.
+2.  **Security:** Proper handling of API keys.
 3.  **AI Integration:** Correct use of Structured Outputs (Zod).
 4.  **Code Quality:** Error handling, clean code, and state management.
 
